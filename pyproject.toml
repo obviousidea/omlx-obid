@@ -135,7 +135,7 @@ mcp = [
     "mcp>=2.0.0,<3",
 ]
 transformers = [
-    "torch==2.15.0",
+    "torch==2.16.0",
 ]
 cluster = [
     # mDNS advertise/browse for cluster peer discovery (_omlx._tcp.local.).
